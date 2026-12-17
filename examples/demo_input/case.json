@@ -1,0 +1,11 @@
+{
+  "case_id": "demo-example",
+  "example_only": true,
+  "task": "Illustrative example task (not an official evaluation case): repair the LaTeX source in examples/demo_project so it compiles without undefined references and keep the result traceable.",
+  "output_contract": {
+    "deliverables": "list of files changed or produced",
+    "summary": "short description of what was done",
+    "sources": "list of source locators",
+    "uncertainty": "remaining gaps or open questions"
+  }
+}

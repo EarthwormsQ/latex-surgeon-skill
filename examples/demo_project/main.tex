@@ -1,0 +1,37 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\title{Illustrative Example: A Repaired Manuscript}
+\author{Example Author}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+This file is an illustrative example for the skill documentation. It is not an
+official evaluation case.
+\end{abstract}
+\section{Introduction}\label{sec:intro}
+A classical relation is stated in Eq.~\eqref{eq:energy}, with context in
+\cite{knuth1984}. Table~\ref{tab:demo} lists two illustrative rows.
+\begin{equation}\label{eq:energy}
+E = mc^2.
+\end{equation}
+\begin{table}[htbp]
+\centering
+\caption{Illustrative table with three columns.}\label{tab:demo}
+\begin{tabular}{lrr}
+\toprule
+Name & Value & Note \\
+\midrule
+A & 1 & 2 \\
+B & 4 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\section{Discussion}\label{sec:discussion}
+See Section~\ref{sec:intro}, Eq.~\eqref{eq:energy} and
+Table~\ref{tab:demo}.
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

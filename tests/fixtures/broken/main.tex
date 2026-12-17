@@ -1,0 +1,37 @@
+\documentclass{article}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\title{Illustrative Example: Broken Manuscript}
+\author{Example Author}
+\date{}
+\begin{document}
+\maketitle
+\section{Introduction}\label{sec:intro}
+As shown in Figure~\ref{fig:missing} and Eq.~\eqref{eq:energy}, the result follows \cite{knuth1984}.
+% TODO: confirm the value before submission
+\begin{equation}\label{eq:energy}
+E = mc^2
+\end{equation}
+The next command is intentionally broken: \badcommand and an image follows.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.5\textwidth]{figures/not_there.png}
+\caption{A missing figure.}\label{fig:missing}
+\end{figure}
+\begin{table}[htbp]
+\centering
+\caption{Illustrative table.}\label{tab:demo}
+\begin{tabular}{lrr}
+\toprule
+Name & Value & Note \\
+\midrule
+A & 1 & 2 & 3 \\
+B & 4 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+See Table~\ref{tab:demo} and Section~\ref{sec:intro}.
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

@@ -1,0 +1,10 @@
+{
+  "case_id": "demo-broken-tex",
+  "task": "Illustrative example case (not an official test case). Fix the manuscript so it compiles and keeps facts and citations traceable.",
+  "output_contract": {
+    "deliverables": "list of edited files with paths",
+    "summary": "short description of the change",
+    "sources": "list of source locators for unchanged and changed facts",
+    "uncertainty": "list of open questions or gaps"
+  }
+}

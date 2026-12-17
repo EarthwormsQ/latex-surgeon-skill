@@ -1,0 +1,28 @@
+{
+  "case_id": "demo-example",
+  "example_only": true,
+  "status": "completed",
+  "deliverables": [
+    "examples/demo_project/main.tex",
+    "examples/demo_project/refs.bib"
+  ],
+  "summary": "Illustrative example only (not an official case result). The demo project compiles with pdflatex after BibTeX processing; no content was invented.",
+  "sources": [
+    {
+      "claim": "E = mc^2 and the citation of Knuth (1984) appear in the demo source.",
+      "locator": "examples/demo_project/main.tex:15-19; examples/demo_project/refs.bib:1-9"
+    }
+  ],
+  "changes": [
+    {
+      "file": "examples/demo_project/main.tex",
+      "what": "Example only: this repaired form corresponds to the illustrative broken fixture; no official case was involved."
+    }
+  ],
+  "uncertainty": [
+    "This is an illustrative example; no official case input was read and no evaluation result is claimed."
+  ],
+  "validation": {
+    "tool": "latex_surgeon.py verify (illustrative)"
+  }
+}
