@@ -86,3 +86,7 @@ python tests/run_smoke.py
 - 本机 Python 3.14.6 的 `tempfile.mkdtemp` 在 DSH 沙箱下创建的子目录无法继续创建子目录，因此自测脚本使用 `os.makedirs` 显式创建工作目录；这是本地测试实现细节，不是 Skill 运行时依赖。
 - Skill 运行不联网，不安装 TeX 宏包；缺引擎、缺关键宏包或字体时按 SKILL.md 的边界处理，用 `partial`/`failed` 和 `uncertainty` 如实记录。
 - PDF 视觉审阅依赖评测环境是否提供 pdftotext/pdftoppm 等工具；没有时使用 `inspect`/`lint`/结构化日志和可获得的 TeX 日志，不伪造视觉检查结果。
+
+## AI 声明
+
+本仓库的 AI 使用说明见 [AI_DISCLOSURE.md](AI_DISCLOSURE.md)。
